@@ -14,7 +14,11 @@ LINE = (
 
 
 def main() -> None:
+    # Gate: one line, 1-160 chars. The call: max pain too far overhead to
+    # pin price into the Dec 25 quarterly expiry, so thin holiday
+    # liquidity drifts lower instead of being pulled up.
     assert 1 <= len(LINE) <= 160, len(LINE)
+    assert "\n" not in LINE
     out_dir = "/output"
     try:
         os.makedirs(out_dir, exist_ok=True)
